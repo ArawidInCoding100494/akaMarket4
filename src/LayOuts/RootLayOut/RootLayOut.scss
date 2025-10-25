@@ -1,0 +1,41 @@
+.rootLayOut{
+    background: var(--bg);
+
+
+    &-header{
+        padding: 15px 20px;
+        border-bottom: 3px solid white;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+
+        &-nav{
+            width: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+
+
+            &-navLink{
+                text-transform: capitalize;
+                font-weight: bold;
+                padding: 6px 10px;
+                border-radius: 10px;
+                color: black;
+
+
+                &.active{
+                    background: white;
+                }
+                
+        }
+    }
+}
+
+ &-main{
+        padding: 10px;
+    }
+
+}

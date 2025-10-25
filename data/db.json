@@ -1,0 +1,68 @@
+{
+  "brands": [
+    {
+      "id": "1",
+      "brandName": "polwon",
+      "products": [
+        {
+          "id": 101,
+          "maxName": "drell",
+          "cAmount": "12",
+          "cPrice": 30000,
+          "itogo": 360000,
+          "sana": "24-10-25"
+        },
+        {
+          "id": 102,
+          "maxName": "arra",
+          "cAmount": 10,
+          "cPrice": 40000,
+          "itogo": 4000000,
+          "sana": "24-10-25"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "brandName": "epa",
+      "products": [
+        {
+          "id": 201,
+          "maxName": "nasos",
+          "cAmount": 5,
+          "cPrice": 300000,
+          "itogo": 1500000,
+          "sana": "24-10-25"
+        }
+      ]
+    },
+    {
+      "id": "483482b3-529e-4f78-9610-f6e590697b4c",
+      "brandName": "strong",
+      "products": [
+        {
+          "id": "213783d0-b526-45dc-ae89-f2ffaa63ebe2",
+          "maxName": "arra",
+          "cAmount": 5,
+          "cPrice": 23000,
+          "itogo": 575000,
+          "sana": "2025-10-24"
+        }
+      ]
+    },
+    {
+      "id": "035cb243-cf9a-4536-9921-93d203a7df81",
+      "brandName": "samsung",
+      "products": [
+        {
+          "id": "ea73f04e-76f5-449a-971c-214c4815bc43",
+          "maxName": "a51",
+          "cAmount": 10,
+          "cPrice": 50000,
+          "itogo": 5000000,
+          "sana": "2025-10-24"
+        }
+      ]
+    }
+  ]
+}

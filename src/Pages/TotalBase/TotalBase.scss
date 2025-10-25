@@ -1,0 +1,31 @@
+.totalBase{
+
+
+    &-up{
+        display: flex;
+        align-items: center;
+        justify-content: end;
+        padding: 10px ;
+
+
+        &-title{
+            text-transform: capitalize;
+            font-weight: bold;
+            margin-right: 15px;
+        }
+    }
+
+    &-down{
+        border: var(--border);
+        border-radius: 10px;
+        padding: 10px;
+        margin: 10px auto;
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+
+       nav{
+        margin: 10px 0;
+        text-align: center;
+       }
+    }
+}
